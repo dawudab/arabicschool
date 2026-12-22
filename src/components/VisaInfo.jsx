@@ -1,5 +1,6 @@
 import React from 'react';
 import { useTranslation } from 'react-i18next';
+import { WHATSAPP_URL } from '../constants';
 
 export default function VisaInfo() {
   const { t, i18n } = useTranslation();
@@ -72,7 +73,7 @@ export default function VisaInfo() {
               </p>
             </div>
             <a
-              href="https://wa.me/22233313150"
+              href={WHATSAPP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="shrink-0 px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-xs font-bold shadow transition-all"

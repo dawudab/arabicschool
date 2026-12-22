@@ -1,5 +1,5 @@
-export const WHATSAPP_URL = 'https://wa.me/22233313150'
-export const PHONE_DISPLAY = '+222 33 31 31 50'
+export const WHATSAPP_URL = 'https://wa.me/22248961671'
+export const PHONE_DISPLAY = '+222 48 96 16 71'
 export const NATIVE_NAME = 'محظرة الأندلس العلمية'
 export const LATIN_NAME = 'Mahdara Al-Andalous Al-Ilmiyya'
 

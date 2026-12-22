@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { WHATSAPP_URL } from '../constants';
 
 const CURRENCIES = {
   USD: { symbol: '$', code: 'USD', rate: 1, nameKey: 'usd', decimals: 0 },
@@ -326,7 +327,7 @@ export default function Pricing() {
 
           {/* WhatsApp CTA */}
           <a
-            href="https://wa.me/22233313150"
+            href={WHATSAPP_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="w-full py-4 px-6 rounded-2xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-center shadow-lg shadow-brand-600/25 transition-all duration-300 flex items-center justify-center gap-2"
